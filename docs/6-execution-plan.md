@@ -73,24 +73,24 @@ VITE_API_BASE_URL=
 
 ### 세부 작업 목록
 
-- [ ] 모노레포 구조 생성
+- [x] 모노레포 구조 생성
   - `apps/web`
   - `apps/api`
   - `packages/config`
   - `packages/types`
-- [ ] 패키지 매니저 확정
+- [x] 패키지 매니저 확정
   - 권장: `pnpm`
-- [ ] 루트 `package.json`과 워크스페이스 설정 작성
-- [ ] 프론트엔드 초기화
+- [x] 루트 `package.json`과 워크스페이스 설정 작성
+- [x] 프론트엔드 초기화
   - `Vite + React + TypeScript`
-- [ ] 백엔드 초기화
+- [x] 백엔드 초기화
   - `Express + TypeScript`
-- [ ] 공통 개발 도구 설치
+- [x] 공통 개발 도구 설치
   - `typescript`
   - `eslint`
   - `prettier`
   - `dotenv`
-- [ ] 프론트엔드 패키지 설치
+- [x] 프론트엔드 패키지 설치
   - `react`
   - `react-dom`
   - `react-router-dom`
@@ -98,7 +98,7 @@ VITE_API_BASE_URL=
   - `postcss`
   - `autoprefixer`
   - `@tanstack/react-query` 또는 동등한 API 상태 관리 도구
-- [ ] 백엔드 패키지 설치
+- [x] 백엔드 패키지 설치
   - `express`
   - `cors`
   - `zod`
@@ -106,21 +106,21 @@ VITE_API_BASE_URL=
   - `jsonwebtoken`
   - `pg`
   - `dotenv`
-- [ ] 테스트 도구 설치
+- [x] 테스트 도구 설치
   - 프론트: `vitest`, `@testing-library/react`
   - 백엔드: `vitest` 또는 `jest`, `supertest`
   - E2E: `playwright`
-- [ ] `.env.example` 작성
-- [ ] `apps/api/.env.local`, `apps/web/.env.local` 로컬 템플릿 작성
-- [ ] Tailwind 초기 설정 추가
-- [ ] [5-1-style-guide.md](C:\_vibe\todolist\docs\5-1-style-guide.md)의 토큰 기준으로 `tailwind.config.js` 초안 반영
-- [ ] 실행 스크립트 작성
+- [x] `.env.example` 작성
+- [x] `apps/api/.env.local`, `apps/web/.env.local` 로컬 템플릿 작성
+- [x] Tailwind 초기 설정 추가
+- [x] [5-1-style-guide.md](C:\_vibe\todolist\docs\5-1-style-guide.md)의 토큰 기준으로 `tailwind.config.js` 초안 반영
+- [x] 실행 스크립트 작성
   - `dev:web`
   - `dev:api`
   - `build:web`
   - `build:api`
   - `test`
-- [ ] API 명세를 구현 기준 계약으로 고정
+- [x] API 명세를 구현 기준 계약으로 고정
 
 ### 완료 기준 (Definition of Done)
 
@@ -131,10 +131,10 @@ VITE_API_BASE_URL=
 
 ### 다음 Task로 넘어가기 전 확인사항
 
-- [ ] `apps/web`, `apps/api`가 독립적으로 실행된다.
-- [ ] `.env`에 비밀값이 하드코딩되지 않았다.
-- [ ] 테스트 명령이 빈 테스트라도 실행된다.
-- [ ] API 베이스 URL, 포트, DB 연결 방식이 확정됐다.
+- [x] `apps/web`, `apps/api`가 독립적으로 실행된다.
+- [x] `.env`에 비밀값이 하드코딩되지 않았다.
+- [x] 테스트 명령이 빈 테스트라도 실행된다.
+- [x] API 베이스 URL, 포트, DB 연결 방식이 확정됐다.
 
 ---
 
